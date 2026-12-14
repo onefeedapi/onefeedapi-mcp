@@ -1,0 +1,24 @@
+{
+  "name": "@onefeedapi/mcp",
+  "version": "0.1.0",
+  "description": "Local stdio bridge to OneFeedAPI remote MCP",
+  "type": "module",
+  "author": "OneFeedAPI",
+  "homepage": "https://onefeedapi.com/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onefeedapi/onefeedapi-mcp.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "bin": {
+    "onefeedapi-mcp": "bridge.js"
+  },
+  "files": [
+    "bridge.js"
+  ]
+}
