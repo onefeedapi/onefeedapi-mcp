@@ -1,10 +1,10 @@
 {
   "name": "@onefeedapi/mcp",
-  "version": "0.1.0",
-  "description": "Local stdio bridge to OneFeedAPI remote MCP",
+  "version": "0.1.1",
+  "description": "Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.",
   "type": "module",
   "author": "OneFeedAPI",
-  "homepage": "https://onefeedapi.com/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp",
+  "homepage": "https://onefeedapi.com/?utm_source=npm&utm_medium=referral&utm_campaign=onefeedapi-mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/onefeedapi/onefeedapi-mcp.git"
@@ -20,5 +20,13 @@
   },
   "files": [
     "bridge.js"
+  ],
+  "keywords": [
+    "onefeedapi",
+    "social-media",
+    "xiaohongshu",
+    "douyin",
+    "wechat",
+    "mcp"
   ]
 }
