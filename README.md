@@ -2,12 +2,12 @@
 
 [@onefeedapi/mcp on npm](https://www.npmjs.com/package/@onefeedapi/mcp) · Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.
 
-[Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/)
+[Claude setup](guides/claude.md) · [Cursor setup](guides/cursor.md) · [Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/)
 
 Connect a Streamable HTTP client to https://onefeedapi.com/mcp or use this stdio configuration with Node.js 20+ in Claude Desktop or Cursor. Restart the client after saving.
 
 ```json
-{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.1"]}}}
+{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.0"]}}}
 ```
 
 Try “Find Douyin creator search, describe its parameters and stop before spending credits.” Discovery with find and describe works without credentials. For authenticated tools supply ONEFEED_API_KEY through your client's secret settings. For direct HTTP clients use a Bearer header. Never paste keys into prompts.
