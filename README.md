@@ -1,5 +1,7 @@
 # OneFeedAPI MCP
 
+[Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/)
+
 Connect a Streamable HTTP client to https://onefeedapi.com/mcp or clone this repository and run the local bridge with Node.js 20+. Replace the example path with the absolute path to bridge.js.
 
 ```json
