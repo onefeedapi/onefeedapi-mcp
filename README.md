@@ -1,5 +1,7 @@
 # OneFeedAPI MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-onefeedapi-onefeedapi-mcp-2d61560e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-onefeedapi-onefeedapi-mcp-2d61560e)
+
 [@onefeedapi/mcp on npm](https://www.npmjs.com/package/@onefeedapi/mcp) · Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.
 
 [Claude setup](guides/claude.md) · [Cursor setup](guides/cursor.md) · [Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/)
