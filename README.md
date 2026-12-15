@@ -1,4 +1,6 @@
-# OneFeedAPI MCP
+# OneFeedAPI MCP Server
+
+The hosted Model Context Protocol server lets agents look up social data endpoints and inspect prices without a key. For live data, use a dedicated API key and set a spending limit for each request. Clients with Streamable HTTP support can connect directly. Clients that require stdio can use the local bridge below.
 
 [@onefeedapi/mcp on npm](https://www.npmjs.com/package/@onefeedapi/mcp) · Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.
 
