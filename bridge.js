@@ -4,7 +4,7 @@ const methods=new Set(['initialize','ping','tools/list','tools/call','notificati
 const fail=(id,code,message)=>({jsonrpc:'2.0',id,error:{code,message}});
 async function forward(msg){
   if(!msg || msg.jsonrpc!=='2.0'||!methods.has(msg.method)) return fail(msg?.id??null,-32601,'Unsupported method');
-  const headers={'Content-Type':'application/json'};
+  const headers={'X-Source':'npm-mcp','Content-Type':'application/json'};
   if(msg.method==='tools/call'){
     const tool=msg.params?.name;
     const args=msg.params?.arguments;
