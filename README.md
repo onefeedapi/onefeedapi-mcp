@@ -2,6 +2,8 @@
 
 The hosted Model Context Protocol server lets agents look up social data endpoints and inspect prices without a key. For live data, use a dedicated API key and set a spending limit for each request. Clients with Streamable HTTP support can connect directly. Clients that require stdio can use the local bridge below.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-onefeedapi-onefeedapi-mcp-2d61560e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-onefeedapi-onefeedapi-mcp-2d61560e)
+
 [@onefeedapi/mcp on npm](https://www.npmjs.com/package/@onefeedapi/mcp) · Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.
 
 [Claude setup](guides/claude.md) · [Cursor setup](guides/cursor.md) · [Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/)
