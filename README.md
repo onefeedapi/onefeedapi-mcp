@@ -23,3 +23,9 @@ The bridge requires a positive max_price string for call. Confirm the budget bef
 Contact: support@onefeedapi.com
 
 Requests include the fixed X-Source label npm-mcp for aggregate client statistics. No device identifier is generated. [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=package&utm_campaign=npm-mcp)
+
+**[远程 MCP 与本地桥接](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=field_note)**
+
+客户端支持 Streamable HTTP 时可直接配置远程地址。只支持 stdio 时使用本地桥接，避免同时注册两套同名工具。
+
+Register one transport per client so each tool appears only once.
