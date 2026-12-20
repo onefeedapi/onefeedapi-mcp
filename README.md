@@ -1,4 +1,16 @@
-# OneFeedAPI MCP Server
+# Claude 与 Cursor 接入小红书、抖音 MCP · Connect Claude and Cursor to RedNote and Douyin MCP
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=readme_en)
+
+先问助手能否查到星图达人搜索，再让它说明内容匹配参数。只需查价时停在 describe。远程地址和本地桥接任选一种，避免同一工具出现两次。
+
+Ask the client to locate Xingtu creator search and explain content matching. Stop at describe for a price check. Choose one transport so the client does not register duplicate tools.
+
+| 中文接口文档 | API reference |
+|---|---|
+| [抖音星图达人搜索](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=reference_zh) | [Douyin Xingtu creator search](https://onefeedapi.com/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=reference_en) |
 
 The hosted Model Context Protocol server lets agents look up social data endpoints and inspect prices without a key. For live data, use a dedicated API key and set a spending limit for each request. Clients with Streamable HTTP support can connect directly. Clients that require stdio can use the local bridge below.
 
@@ -18,7 +30,7 @@ The bridge requires a positive max_price string for call. Confirm the budget bef
 
 中文：支持远程 MCP 和本地标准输入输出。先用 find 和 describe 查接口及定价，再确认预算。请勿把密钥写进聊天或公开配置。
 
-[Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp)
+[Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp)
 
 Contact: support@onefeedapi.com
 
