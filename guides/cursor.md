@@ -20,6 +20,6 @@ For paid requests use a personal configuration and inject a secret using the cli
 {"mcpServers":{"onefeedapi":{"url":"https://onefeedapi.com/mcp","headers":{"Authorization":"Bearer ${env:ONEFEED_API_KEY}"}}}}
 ```
 
-每次 call 前核实请求参数、实际价格和美元上限 max_price。只授权一页，先看回执再决定是否继续。空结果和部分失败可能收费。
+每次 call 前核实请求参数、实际价格和美元上限 max_price。只授权一页，先看回执再决定是否继续。失败请求不扣费，成功返回空列表可能计费。
 
 [Cursor MCP documentation](https://cursor.com/docs/context/mcp) · [OneFeedAPI guide](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=cursor-guide) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=cursor-guide)

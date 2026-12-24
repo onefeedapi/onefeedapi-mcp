@@ -22,6 +22,6 @@ For Claude Desktop with Node.js 20+, merge the following entry into the existing
 
 For paid requests the bridge process must receive ONEFEED_API_KEY through a secure local environment. A desktop app may not inherit your terminal environment. Without it, use only public tools. Never put keys into chat or shared files.
 
-付费查询前确认单页预算和关键词。每页独立计费，空结果和部分异常也可能收费。先查看回执再决定是否重试。已保存结果可在一小时内用 read_more 读取。
+付费查询前确认单页预算和关键词。每页独立计费，失败请求不扣费，成功返回空列表可能计费。先查看回执再决定是否重试。已保存结果可在一小时内用 read_more 读取。
 
 [Claude connector instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) · [OneFeedAPI setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=claude-guide) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=claude-guide)

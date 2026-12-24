@@ -1,6 +1,6 @@
 {
   "name": "@onefeedapi/mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.",
   "type": "module",
   "author": "OneFeedAPI",
