@@ -45,3 +45,13 @@ Requests include the fixed X-Source label npm-mcp for aggregate client statistic
 客户端支持 Streamable HTTP 时可直接配置远程地址。只支持 stdio 时使用本地桥接，避免同时注册两套同名工具。
 
 Register one transport per client so each tool appears only once.
+
+## [交付前检查字幕时间轴 · Check caption timing before delivery](https://github.com/onefeedapi/creator-desk/blob/main/caption-review/SKILL.md)
+
+提供已保存的字幕和视频时长。第一段到 1800 毫秒结束，下一段从 1600 毫秒开始，应标记 200 毫秒重叠并保留原文。
+
+Supply saved captions and the video duration. If one cue ends at 1800 ms and the next starts at 1600 ms, flag a 200 ms overlap and preserve the original text.
+
+```sh
+npx skills add onefeedapi/creator-desk --skill caption-review
+```

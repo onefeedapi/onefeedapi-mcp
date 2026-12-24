@@ -33,3 +33,11 @@ Catalog excerpt for identifying the operation. Read the current quote before run
 Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page.
 
 [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=guide_en&capability=xiaohongshu.notes.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=guide_en)
+
+## [Check caption timing before delivery](https://github.com/onefeedapi/creator-desk/blob/main/caption-review/SKILL.md)
+
+Supply saved captions and the video duration. If one cue ends at 1800 ms and the next starts at 1600 ms, flag a 200 ms overlap and preserve the original text.
+
+```sh
+npx skills add onefeedapi/creator-desk --skill caption-review
+```

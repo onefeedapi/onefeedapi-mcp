@@ -33,3 +33,11 @@ node --test test/guard.test.js
 仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=guide_zh&capability=xiaohongshu.notes.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp&utm_content=guide_zh)
+
+## [交付前检查字幕时间轴](https://github.com/onefeedapi/creator-desk/blob/main/caption-review/SKILL.md)
+
+提供已保存的字幕和视频时长。第一段到 1800 毫秒结束，下一段从 1600 毫秒开始，应标记 200 毫秒重叠并保留原文。
+
+```sh
+npx skills add onefeedapi/creator-desk --skill caption-review
+```
