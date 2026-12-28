@@ -1,5 +1,7 @@
 # Connect Claude and Cursor to RedNote and Douyin MCP
 
+[只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
+
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
 Ask the client to locate Xingtu creator search and explain content matching. Stop at describe for a price check. Choose one transport so the client does not register duplicate tools.

@@ -1,5 +1,7 @@
 # Claude 与 Cursor 接入小红书、抖音 MCP
 
+[只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
+
 [English](README.en.md) · [OneFeedAPI](README.md)
 
 先问助手能否查到星图达人搜索，再让它说明内容匹配参数。只需查价时停在 describe。远程地址和本地桥接任选一种，避免同一工具出现两次。
