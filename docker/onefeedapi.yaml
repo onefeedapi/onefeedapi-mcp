@@ -1,0 +1,9 @@
+name: onefeedapi
+title: OneFeedAPI
+description: Discover RedNote, Douyin and WeChat data operations and inspect prices before choosing a paid query.
+type: remote
+remote:
+  transport_type: streamable-http
+  url: https://onefeedapi.com/mcp
+icon: https://onefeedapi.com/favicon.svg
+readme: https://onefeedapi.com/mcp/

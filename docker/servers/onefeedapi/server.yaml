@@ -1,0 +1,17 @@
+name: onefeedapi
+type: remote
+meta:
+  category: data-analytics
+  tags:
+    - social-media
+    - search
+    - remote
+about:
+  title: OneFeedAPI
+  description: Discover social data operations and inspect parameters and prices for RedNote, Douyin and WeChat. Live requests require separate credentials and a budget.
+  icon: https://onefeedapi.com/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://onefeedapi.com/mcp
+source:
+  project: https://github.com/onefeedapi/onefeedapi-mcp

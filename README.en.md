@@ -1,6 +1,6 @@
 # Connect Claude and Cursor to RedNote and Douyin MCP
 
-[只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
+[Docker MCP Toolkit · 查询接口与价格](docker/README.md) · [只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
@@ -14,7 +14,7 @@ node --test test/guard.test.js
 ```
 Merge this local bridge into the client configuration and restart. The first launch downloads dependencies.
 ```json
-{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.0"]}}}
+{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.3"]}}}
 ```
 
 > Describe douyin.xingtu.creators.search and its price. List the required inputs and stop before fetching live records.

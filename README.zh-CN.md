@@ -1,6 +1,6 @@
 # Claude 与 Cursor 接入小红书、抖音 MCP
 
-[只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
+[Docker MCP Toolkit · 查询接口与价格](docker/README.md) · [只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
@@ -14,7 +14,7 @@ node --test test/guard.test.js
 ```
 本地桥接配置示例。合并到客户端配置后重启，首次启动会下载依赖。
 ```json
-{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.0"]}}}
+{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.3"]}}}
 ```
 
 > 只查看 douyin.xingtu.creators.search 的入参和费用，列出必填项后停止，不查询真实数据。

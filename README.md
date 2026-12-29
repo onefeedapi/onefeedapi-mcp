@@ -1,6 +1,6 @@
 # Claude 与 Cursor 接入小红书、抖音 MCP · Connect Claude and Cursor to RedNote and Douyin MCP
 
-[只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
+[Docker MCP Toolkit · 查询接口与价格](docker/README.md) · [只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
 
 OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
 
@@ -27,7 +27,7 @@ The hosted Model Context Protocol server lets agents look up social data endpoin
 Connect a Streamable HTTP client to https://onefeedapi.com/mcp or use this stdio configuration with Node.js 20+ in Claude Desktop or Cursor. Restart the client after saving.
 
 ```json
-{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.0"]}}}
+{"mcpServers":{"onefeedapi":{"command":"npx","args":["-y","@onefeedapi/mcp@0.1.3"]}}}
 ```
 
 Try “Find Douyin creator search, describe its parameters and stop before spending credits.” Discovery with find and describe works without credentials. For authenticated tools supply ONEFEED_API_KEY through your client's secret settings. For direct HTTP clients use a Bearer header. Never paste keys into prompts.
