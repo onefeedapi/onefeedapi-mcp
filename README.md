@@ -2,9 +2,9 @@
 
 [Docker MCP Toolkit · 查询接口与价格](docker/README.md) · [只查价与参数 / Preview WeChat Channels, Xingtu and Pugongying costs](guides/preview.md)
 
-OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
+OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等多平台接口。可先查看[实时价格](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
 
-Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 platforms and 296 operations. Check [live prices](https://onefeedapi.com/pricing/) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.
+Search RedNote notes, check Douyin trends or retrieve WeChat articles across the supported platforms. Check [live prices](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
@@ -22,7 +22,7 @@ The hosted Model Context Protocol server lets agents look up social data endpoin
 
 [@onefeedapi/mcp on npm](https://www.npmjs.com/package/@onefeedapi/mcp) · Connect Claude Desktop and Cursor to OneFeedAPI social data tools through a local MCP stdio bridge.
 
-[Claude setup](guides/claude.md) · [Cursor setup](guides/cursor.md) · [Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/)
+[Claude setup](guides/claude.md) · [Cursor setup](guides/cursor.md) · [Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp) · [Remote setup guide](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-mcp)
 
 Connect a Streamable HTTP client to https://onefeedapi.com/mcp or use this stdio configuration with Node.js 20+ in Claude Desktop or Cursor. Restart the client after saving.
 
